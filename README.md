@@ -1,6 +1,4 @@
-**# tsp-astar-house-tour
-A* search with an MST heuristic to find the shortest open route visiting all 5 residences, a TSP variant in Python
-**# House-Visiting Tour with A* Search (MST Heuristic)
+# House-Visiting Tour with A* Search (MST Heuristic)
 
 A Python implementation of **A\* search** that plans the shortest open route starting at Sunway University and visiting every group member's residence at least once. Built as a **group project** for *CSC3206 Artificial Intelligence – Assignment 2* at Sunway University.
 
