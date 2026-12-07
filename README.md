@@ -1,6 +1,6 @@
 # House-Visiting Tour with A* Search (MST Heuristic)
 
-A Python implementation of **A\* search** that plans the shortest open route starting at Sunway University and visiting every group member's residence at least once. Built as a **group project** for *CSC3206 Artificial Intelligence – Assignment 2* at Sunway University.
+A Python implementation of **A\* search** that plans the shortest open route starting at Sunway University and visiting five residential locations nearby. Built as a **group project** for *CSC3206 Artificial Intelligence – Assignment 2* at Sunway University.
 
 **Result:** the optimal tour is **10.65 km**, found after expanding only **6 states**.
 
@@ -64,7 +64,7 @@ Note that `f` stays at 10.65 throughout. The heuristic is so tight on this graph
 - Total distance re-added by hand: 0.55 + 1.90 + 2.50 + 2.00 + 3.70 = 10.65 km.
 - Brute force over all **120** visiting orders of the five residences confirmed no shorter route exists.
 - Uniform Cost Search found the same route but expanded more states than A\*.
-- The runner-up route (via Waterfront → YOLO → Geo Residence) is 11.60 km, 8.9% longer.
+- The runner-up route (SS13 → Nadayu28 → Waterfront → Geo Residence → YOLO) is 11.60 km, 8.9% longer.
 
 ## Adapting it
 
